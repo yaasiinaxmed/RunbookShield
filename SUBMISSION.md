@@ -3,7 +3,8 @@
 **Tagline:** Know what broke last time before you ship this time.
 **Category:** Apps for Software Teams
 **Bonus prizes:** Best Agents (Rovo) · Best app with MCP
-**Installation link:** generated in the developer console (Distribution → sharing); it is pasted into Devpost, not committed here.
+**Installation link:** https://yasinahmed.xyz/runbookshield/install (redirects to Atlassian's signed install page)
+**Privacy policy:** https://yasinahmed.xyz/runbookshield/privacy
 
 ---
 

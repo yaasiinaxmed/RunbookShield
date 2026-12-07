@@ -11,6 +11,10 @@ an MCP server — built on Atlassian Forge. Codegeist 2026 entry (Apps for Softw
 
 No paid API keys and no external egress: everything uses the host site's Jira and Confluence REST APIs.
 
+**Install:** [yasinahmed.xyz/runbookshield/install](https://yasinahmed.xyz/runbookshield/install) (short link to Atlassian's
+signed install page) · **Website:** [yasinahmed.xyz/runbookshield](https://yasinahmed.xyz/runbookshield) ·
+**Privacy:** [PRIVACY.md](./PRIVACY.md) ([web version](https://yasinahmed.xyz/runbookshield/privacy))
+
 ## Layout
 
 ```
