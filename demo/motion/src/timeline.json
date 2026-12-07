@@ -1,0 +1,664 @@
+{
+ "fps": 30,
+ "frames": 5429,
+ "scenes": [
+  {
+   "id": "cold",
+   "kind": "motion",
+   "start": 0.0,
+   "frames": 585,
+   "startFrame": 0,
+   "visual": 0.0,
+   "sentences": [
+    {
+     "file": "vo/cold-0.wav",
+     "duration": 1.259,
+     "caption": "Friday afternoon.",
+     "chunks": [
+      "Friday afternoon."
+     ],
+     "start": 0.9,
+     "end": 2.159
+    },
+    {
+     "file": "vo/cold-1.wav",
+     "duration": 2.624,
+     "caption": "Someone's about to migrate the billing database.",
+     "chunks": [
+      "Someone's about to migrate the billing database."
+     ],
+     "start": 2.7,
+     "end": 5.324
+    },
+    {
+     "file": "vo/cold-2.wav",
+     "duration": 6.293,
+     "caption": "The last time anyone touched billing, customers got charged twice \u2014 and payments started getting rejected.",
+     "chunks": [
+      "The last time anyone touched billing,",
+      "customers got charged twice \u2014",
+      "and payments started getting rejected."
+     ],
+     "start": 5.9,
+     "end": 12.193
+    },
+    {
+     "file": "vo/cold-3.wav",
+     "duration": 2.731,
+     "caption": "It's all written down, in Jira and Confluence.",
+     "chunks": [
+      "It's all written down, in Jira and Confluence."
+     ],
+     "start": 12.493,
+     "end": 15.224
+    },
+    {
+     "file": "vo/cold-4.wav",
+     "duration": 2.773,
+     "caption": "Nobody's going to read it before they hit deploy.",
+     "chunks": [
+      "Nobody's going to read it before they hit deploy."
+     ],
+     "start": 15.524,
+     "end": 18.297
+    }
+   ],
+   "cuts": []
+  },
+  {
+   "id": "logo",
+   "kind": "motion",
+   "start": 19.5,
+   "frames": 138,
+   "startFrame": 585,
+   "visual": 0.0,
+   "sentences": [
+    {
+     "file": "vo/logo-0.wav",
+     "duration": 1.28,
+     "caption": "Meet RunbookShield.",
+     "chunks": [
+      "Meet RunbookShield."
+     ],
+     "start": 1.5,
+     "end": 2.78
+    }
+   ],
+   "cuts": []
+  },
+  {
+   "id": "panel",
+   "kind": "clip",
+   "start": 24.1,
+   "frames": 435,
+   "startFrame": 723,
+   "visual": 14.5,
+   "sentences": [
+    {
+     "file": "vo/panel-0.wav",
+     "duration": 3.648,
+     "caption": "Open any Jira work item, and RunbookShield is already there.",
+     "chunks": [
+      "Open any Jira work item,",
+      "and RunbookShield is already there."
+     ],
+     "start": 0.6,
+     "end": 4.248
+    },
+    {
+     "file": "vo/panel-1.wav",
+     "duration": 4.16,
+     "caption": "It reads the change, searches your team's own history, and scores the risk.",
+     "chunks": [
+      "It reads the change, searches your team's own history,",
+      "and scores the risk."
+     ],
+     "start": 5.6,
+     "end": 9.76
+    }
+   ],
+   "cuts": [
+    {
+     "src": "01-panel",
+     "from": 0,
+     "to": 4.5,
+     "rate": 1,
+     "sceneStart": 0.0,
+     "length": 4.5
+    },
+    {
+     "src": "01-panel",
+     "from": 44,
+     "to": 56,
+     "rate": 1.2,
+     "sceneStart": 4.5,
+     "length": 10.0
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "kind": "motion",
+   "start": 38.6,
+   "frames": 567,
+   "startFrame": 1158,
+   "visual": 0.0,
+   "sentences": [
+    {
+     "file": "vo/score-0.wav",
+     "duration": 2.283,
+     "caption": "84 out of 100. Critical.",
+     "chunks": [
+      "84 out of 100. Critical."
+     ],
+     "start": 0.9,
+     "end": 3.183
+    },
+    {
+     "file": "vo/score-1.wav",
+     "duration": 1.301,
+     "caption": "And it shows its work.",
+     "chunks": [
+      "And it shows its work."
+     ],
+     "start": 3.483,
+     "end": 4.784
+    },
+    {
+     "file": "vo/score-2.wav",
+     "duration": 5.205,
+     "caption": "Nine related incidents. A schema change. Money on the line. A late-week deploy.",
+     "chunks": [
+      "Nine related incidents. A schema change.",
+      "Money on the line. A late-week deploy."
+     ],
+     "start": 5.2,
+     "end": 10.405
+    },
+    {
+     "file": "vo/score-3.wav",
+     "duration": 3.2,
+     "caption": "There's a runbook for this area, so that takes eight points off.",
+     "chunks": [
+      "There's a runbook for this area,",
+      "so that takes eight points off."
+     ],
+     "start": 11.0,
+     "end": 14.2
+    },
+    {
+     "file": "vo/score-4.wav",
+     "duration": 2.88,
+     "caption": "No black box. Just arithmetic you can check.",
+     "chunks": [
+      "No black box. Just arithmetic you can check."
+     ],
+     "start": 14.6,
+     "end": 17.48
+    }
+   ],
+   "cuts": []
+  },
+  {
+   "id": "evidence",
+   "kind": "clip",
+   "start": 57.5,
+   "frames": 555,
+   "startFrame": 1725,
+   "visual": 18.5,
+   "sentences": [
+    {
+     "file": "vo/evidence-0.wav",
+     "duration": 2.432,
+     "caption": "Every signal links to the evidence behind it.",
+     "chunks": [
+      "Every signal links to the evidence behind it."
+     ],
+     "start": 0.5,
+     "end": 2.932
+    },
+    {
+     "file": "vo/evidence-1.wav",
+     "duration": 4.16,
+     "caption": "Related tickets. The runbooks and postmortems it found in Confluence.",
+     "chunks": [
+      "Related tickets.",
+      "The runbooks and postmortems it found in Confluence."
+     ],
+     "start": 8.0,
+     "end": 12.16
+    },
+    {
+     "file": "vo/evidence-2.wav",
+     "duration": 2.923,
+     "caption": "And a mitigation checklist, with the must-dos first.",
+     "chunks": [
+      "And a mitigation checklist, with the must-dos first."
+     ],
+     "start": 14.2,
+     "end": 17.123
+    }
+   ],
+   "cuts": [
+    {
+     "src": "01-panel",
+     "from": 56,
+     "to": 93,
+     "rate": 2,
+     "sceneStart": 0.0,
+     "length": 18.5
+    }
+   ]
+  },
+  {
+   "id": "subtasks",
+   "kind": "clip",
+   "start": 76.0,
+   "frames": 465,
+   "startFrame": 2280,
+   "visual": 15.467,
+   "sentences": [
+    {
+     "file": "vo/subtasks-0.wav",
+     "duration": 2.539,
+     "caption": "One click turns the must-dos into sub-tasks.",
+     "chunks": [
+      "One click turns the must-dos into sub-tasks."
+     ],
+     "start": 0.3,
+     "end": 2.839
+    },
+    {
+     "file": "vo/subtasks-1.wav",
+     "duration": 1.067,
+     "caption": "Seven of them.",
+     "chunks": [
+      "Seven of them."
+     ],
+     "start": 7.0,
+     "end": 8.067
+    },
+    {
+     "file": "vo/subtasks-2.wav",
+     "duration": 2.261,
+     "caption": "Click again, and nothing gets duplicated.",
+     "chunks": [
+      "Click again, and nothing gets duplicated."
+     ],
+     "start": 10.6,
+     "end": 12.861
+    }
+   ],
+   "cuts": [
+    {
+     "src": "02-actions",
+     "from": 0,
+     "to": 2.5,
+     "rate": 1,
+     "sceneStart": 0.0,
+     "length": 2.5
+    },
+    {
+     "src": "02-actions",
+     "from": 2.5,
+     "to": 15,
+     "rate": 3,
+     "sceneStart": 2.5,
+     "length": 4.167
+    },
+    {
+     "src": "02-actions",
+     "from": 15,
+     "to": 20,
+     "rate": 1.25,
+     "sceneStart": 6.667,
+     "length": 4.0
+    },
+    {
+     "src": "02-actions",
+     "from": 29,
+     "to": 35,
+     "rate": 1.25,
+     "sceneStart": 10.667,
+     "length": 4.8
+    }
+   ]
+  },
+  {
+   "id": "audit",
+   "kind": "clip",
+   "start": 91.5,
+   "frames": 611,
+   "startFrame": 2745,
+   "visual": 20.348,
+   "sentences": [
+    {
+     "file": "vo/audit-0.wav",
+     "duration": 1.579,
+     "caption": "Then, record the decision.",
+     "chunks": [
+      "Then, record the decision."
+     ],
+     "start": 0.4,
+     "end": 1.979
+    },
+    {
+     "file": "vo/audit-1.wav",
+     "duration": 4.181,
+     "caption": "The audit comment captures the score, the signals, the evidence, and the plan.",
+     "chunks": [
+      "The audit comment captures the score, the signals,",
+      "the evidence, and the plan."
+     ],
+     "start": 8.9,
+     "end": 13.081
+    },
+    {
+     "file": "vo/audit-2.wav",
+     "duration": 3.904,
+     "caption": "So months from now, anyone can see why this shipped. Or why it didn't.",
+     "chunks": [
+      "So months from now, anyone can see why this shipped.",
+      "Or why it didn't."
+     ],
+     "start": 14.6,
+     "end": 18.504
+    }
+   ],
+   "cuts": [
+    {
+     "src": "03-comment",
+     "from": 0,
+     "to": 8,
+     "rate": 3,
+     "sceneStart": 0.0,
+     "length": 2.667
+    },
+    {
+     "src": "03-comment",
+     "from": 8,
+     "to": 17,
+     "rate": 1.5,
+     "sceneStart": 2.667,
+     "length": 6.0
+    },
+    {
+     "src": "03-comment",
+     "from": 31.3,
+     "to": 57,
+     "rate": 2.2,
+     "sceneStart": 8.667,
+     "length": 11.682
+    }
+   ]
+  },
+  {
+   "id": "rovo",
+   "kind": "clip",
+   "start": 111.867,
+   "frames": 710,
+   "startFrame": 3356,
+   "visual": 23.643,
+   "sentences": [
+    {
+     "file": "vo/rovo-0.wav",
+     "duration": 1.152,
+     "caption": "Rather just ask?",
+     "chunks": [
+      "Rather just ask?"
+     ],
+     "start": 0.2,
+     "end": 1.352
+    },
+    {
+     "file": "vo/rovo-1.wav",
+     "duration": 2.496,
+     "caption": "RunbookShield is also a Rovo agent.",
+     "chunks": [
+      "RunbookShield is also a Rovo agent."
+     ],
+     "start": 1.652,
+     "end": 4.148
+    },
+    {
+     "file": "vo/rovo-2.wav",
+     "duration": 1.451,
+     "caption": "\u201cIs this safe to deploy?\u201d",
+     "chunks": [
+      "\u201cIs this safe to deploy?\u201d"
+     ],
+     "start": 4.448,
+     "end": 5.899
+    },
+    {
+     "file": "vo/rovo-3.wav",
+     "duration": 4.459,
+     "caption": "It runs the same engine, and answers. Not safe. 84, critical.",
+     "chunks": [
+      "It runs the same engine, and answers. Not safe. 84,",
+      "critical."
+     ],
+     "start": 10.8,
+     "end": 15.259
+    },
+    {
+     "file": "vo/rovo-4.wav",
+     "duration": 3.029,
+     "caption": "With the incidents to prove it, and a checklist to fix it.",
+     "chunks": [
+      "With the incidents to prove it, and a checklist to fix it."
+     ],
+     "start": 15.559,
+     "end": 18.588
+    }
+   ],
+   "cuts": [
+    {
+     "src": "04-rovo",
+     "from": 0,
+     "to": 5,
+     "rate": 1.25,
+     "sceneStart": 0.0,
+     "length": 4.0
+    },
+    {
+     "src": "04-rovo",
+     "from": 5,
+     "to": 15,
+     "rate": 1.4,
+     "sceneStart": 4.0,
+     "length": 7.143
+    },
+    {
+     "src": "04-rovo",
+     "from": 15,
+     "to": 24,
+     "rate": 1.2,
+     "sceneStart": 11.143,
+     "length": 7.5
+    },
+    {
+     "src": "04-rovo",
+     "from": 24,
+     "to": 40,
+     "rate": 3.2,
+     "sceneStart": 18.643,
+     "length": 5.0
+    }
+   ]
+  },
+  {
+   "id": "confirm",
+   "kind": "clip",
+   "start": 135.533,
+   "frames": 600,
+   "startFrame": 4066,
+   "visual": 20.0,
+   "sentences": [
+    {
+     "file": "vo/confirm-0.wav",
+     "duration": 2.112,
+     "caption": "And when it takes action, it asks first.",
+     "chunks": [
+      "And when it takes action, it asks first."
+     ],
+     "start": 0.4,
+     "end": 2.512
+    },
+    {
+     "file": "vo/confirm-1.wav",
+     "duration": 2.091,
+     "caption": "You see exactly what it's going to write.",
+     "chunks": [
+      "You see exactly what it's going to write."
+     ],
+     "start": 6.4,
+     "end": 8.491
+    },
+    {
+     "file": "vo/confirm-2.wav",
+     "duration": 1.664,
+     "caption": "Confirm, and it's on the record.",
+     "chunks": [
+      "Confirm, and it's on the record."
+     ],
+     "start": 13.6,
+     "end": 15.264
+    }
+   ],
+   "cuts": [
+    {
+     "src": "04-rovo",
+     "from": 88,
+     "to": 92,
+     "rate": 1,
+     "sceneStart": 0.0,
+     "length": 4.0
+    },
+    {
+     "src": "04-rovo",
+     "from": 92,
+     "to": 97,
+     "rate": 2.5,
+     "sceneStart": 4.0,
+     "length": 2.0
+    },
+    {
+     "src": "04-rovo",
+     "from": 97,
+     "to": 102,
+     "rate": 1,
+     "sceneStart": 6.0,
+     "length": 5.0
+    },
+    {
+     "src": "04-rovo",
+     "from": 117.5,
+     "to": 122,
+     "rate": 1,
+     "sceneStart": 11.0,
+     "length": 4.5
+    },
+    {
+     "src": "04-rovo",
+     "from": 122,
+     "to": 129,
+     "rate": 3.5,
+     "sceneStart": 15.5,
+     "length": 2.0
+    },
+    {
+     "src": "04-rovo",
+     "from": 129,
+     "to": 132,
+     "rate": 1.2,
+     "sceneStart": 17.5,
+     "length": 2.5
+    }
+   ]
+  },
+  {
+   "id": "mcp",
+   "kind": "motion",
+   "start": 155.533,
+   "frames": 426,
+   "startFrame": 4666,
+   "visual": 0.0,
+   "sentences": [
+    {
+     "file": "vo/mcp-0.wav",
+     "duration": 1.515,
+     "caption": "Live in your editor instead?",
+     "chunks": [
+      "Live in your editor instead?"
+     ],
+     "start": 0.7,
+     "end": 2.215
+    },
+    {
+     "file": "vo/mcp-1.wav",
+     "duration": 5.675,
+     "caption": "The same tools are available over MCP, for Claude Code, Cursor, or VS Code.",
+     "chunks": [
+      "The same tools are available over MCP, for Claude Code,",
+      "Cursor, or VS Code."
+     ],
+     "start": 2.515,
+     "end": 8.19
+    },
+    {
+     "file": "vo/mcp-2.wav",
+     "duration": 3.883,
+     "caption": "Plus an open-source skill file that teaches your agent the workflow.",
+     "chunks": [
+      "Plus an open-source skill file that teaches your agent the workflow."
+     ],
+     "start": 8.49,
+     "end": 12.373
+    }
+   ],
+   "cuts": []
+  },
+  {
+   "id": "outro",
+   "kind": "motion",
+   "start": 169.733,
+   "frames": 337,
+   "startFrame": 5092,
+   "visual": 0.0,
+   "sentences": [
+    {
+     "file": "vo/outro-0.wav",
+     "duration": 3.008,
+     "caption": "No API keys. No external services.",
+     "chunks": [
+      "No API keys. No external services."
+     ],
+     "start": 0.45,
+     "end": 3.458
+    },
+    {
+     "file": "vo/outro-1.wav",
+     "duration": 2.923,
+     "caption": "Just your team's own history, at the moment it matters.",
+     "chunks": [
+      "Just your team's own history, at the moment it matters."
+     ],
+     "start": 3.758,
+     "end": 6.681
+    },
+    {
+     "file": "vo/outro-2.wav",
+     "duration": 1.045,
+     "caption": "RunbookShield.",
+     "chunks": [
+      "RunbookShield."
+     ],
+     "start": 6.981,
+     "end": 8.026
+    }
+   ],
+   "cuts": []
+  }
+ ]
+}

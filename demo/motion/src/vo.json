@@ -1,0 +1,323 @@
+{
+  "cold": [
+    {
+      "file": "vo/cold-0.wav",
+      "duration": 1.259,
+      "caption": "Friday afternoon.",
+      "chunks": [
+        "Friday afternoon."
+      ]
+    },
+    {
+      "file": "vo/cold-1.wav",
+      "duration": 2.624,
+      "caption": "Someone's about to migrate the billing database.",
+      "chunks": [
+        "Someone's about to migrate the billing database."
+      ]
+    },
+    {
+      "file": "vo/cold-2.wav",
+      "duration": 6.293,
+      "caption": "The last time anyone touched billing, customers got charged twice — and payments started getting rejected.",
+      "chunks": [
+        "The last time anyone touched billing,",
+        "customers got charged twice —",
+        "and payments started getting rejected."
+      ]
+    },
+    {
+      "file": "vo/cold-3.wav",
+      "duration": 2.731,
+      "caption": "It's all written down, in Jira and Confluence.",
+      "chunks": [
+        "It's all written down, in Jira and Confluence."
+      ]
+    },
+    {
+      "file": "vo/cold-4.wav",
+      "duration": 2.773,
+      "caption": "Nobody's going to read it before they hit deploy.",
+      "chunks": [
+        "Nobody's going to read it before they hit deploy."
+      ]
+    }
+  ],
+  "logo": [
+    {
+      "file": "vo/logo-0.wav",
+      "duration": 1.28,
+      "caption": "Meet RunbookShield.",
+      "chunks": [
+        "Meet RunbookShield."
+      ]
+    }
+  ],
+  "panel": [
+    {
+      "file": "vo/panel-0.wav",
+      "duration": 3.648,
+      "caption": "Open any Jira work item, and RunbookShield is already there.",
+      "chunks": [
+        "Open any Jira work item,",
+        "and RunbookShield is already there."
+      ]
+    },
+    {
+      "file": "vo/panel-1.wav",
+      "duration": 4.16,
+      "caption": "It reads the change, searches your team's own history, and scores the risk.",
+      "chunks": [
+        "It reads the change, searches your team's own history,",
+        "and scores the risk."
+      ]
+    }
+  ],
+  "score": [
+    {
+      "file": "vo/score-0.wav",
+      "duration": 2.283,
+      "caption": "84 out of 100. Critical.",
+      "chunks": [
+        "84 out of 100. Critical."
+      ]
+    },
+    {
+      "file": "vo/score-1.wav",
+      "duration": 1.301,
+      "caption": "And it shows its work.",
+      "chunks": [
+        "And it shows its work."
+      ]
+    },
+    {
+      "file": "vo/score-2.wav",
+      "duration": 5.205,
+      "caption": "Nine related incidents. A schema change. Money on the line. A late-week deploy.",
+      "chunks": [
+        "Nine related incidents. A schema change.",
+        "Money on the line. A late-week deploy."
+      ]
+    },
+    {
+      "file": "vo/score-3.wav",
+      "duration": 3.2,
+      "caption": "There's a runbook for this area, so that takes eight points off.",
+      "chunks": [
+        "There's a runbook for this area,",
+        "so that takes eight points off."
+      ]
+    },
+    {
+      "file": "vo/score-4.wav",
+      "duration": 2.88,
+      "caption": "No black box. Just arithmetic you can check.",
+      "chunks": [
+        "No black box. Just arithmetic you can check."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "file": "vo/evidence-0.wav",
+      "duration": 2.432,
+      "caption": "Every signal links to the evidence behind it.",
+      "chunks": [
+        "Every signal links to the evidence behind it."
+      ]
+    },
+    {
+      "file": "vo/evidence-1.wav",
+      "duration": 4.16,
+      "caption": "Related tickets. The runbooks and postmortems it found in Confluence.",
+      "chunks": [
+        "Related tickets.",
+        "The runbooks and postmortems it found in Confluence."
+      ]
+    },
+    {
+      "file": "vo/evidence-2.wav",
+      "duration": 2.923,
+      "caption": "And a mitigation checklist, with the must-dos first.",
+      "chunks": [
+        "And a mitigation checklist, with the must-dos first."
+      ]
+    }
+  ],
+  "subtasks": [
+    {
+      "file": "vo/subtasks-0.wav",
+      "duration": 2.539,
+      "caption": "One click turns the must-dos into sub-tasks.",
+      "chunks": [
+        "One click turns the must-dos into sub-tasks."
+      ]
+    },
+    {
+      "file": "vo/subtasks-1.wav",
+      "duration": 1.067,
+      "caption": "Seven of them.",
+      "chunks": [
+        "Seven of them."
+      ]
+    },
+    {
+      "file": "vo/subtasks-2.wav",
+      "duration": 2.261,
+      "caption": "Click again, and nothing gets duplicated.",
+      "chunks": [
+        "Click again, and nothing gets duplicated."
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "file": "vo/audit-0.wav",
+      "duration": 1.579,
+      "caption": "Then, record the decision.",
+      "chunks": [
+        "Then, record the decision."
+      ]
+    },
+    {
+      "file": "vo/audit-1.wav",
+      "duration": 4.181,
+      "caption": "The audit comment captures the score, the signals, the evidence, and the plan.",
+      "chunks": [
+        "The audit comment captures the score, the signals,",
+        "the evidence, and the plan."
+      ]
+    },
+    {
+      "file": "vo/audit-2.wav",
+      "duration": 3.904,
+      "caption": "So months from now, anyone can see why this shipped. Or why it didn't.",
+      "chunks": [
+        "So months from now, anyone can see why this shipped.",
+        "Or why it didn't."
+      ]
+    }
+  ],
+  "rovo": [
+    {
+      "file": "vo/rovo-0.wav",
+      "duration": 1.152,
+      "caption": "Rather just ask?",
+      "chunks": [
+        "Rather just ask?"
+      ]
+    },
+    {
+      "file": "vo/rovo-1.wav",
+      "duration": 2.496,
+      "caption": "RunbookShield is also a Rovo agent.",
+      "chunks": [
+        "RunbookShield is also a Rovo agent."
+      ]
+    },
+    {
+      "file": "vo/rovo-2.wav",
+      "duration": 1.451,
+      "caption": "“Is this safe to deploy?”",
+      "chunks": [
+        "“Is this safe to deploy?”"
+      ]
+    },
+    {
+      "file": "vo/rovo-3.wav",
+      "duration": 4.459,
+      "caption": "It runs the same engine, and answers. Not safe. 84, critical.",
+      "chunks": [
+        "It runs the same engine, and answers. Not safe. 84,",
+        "critical."
+      ]
+    },
+    {
+      "file": "vo/rovo-4.wav",
+      "duration": 3.029,
+      "caption": "With the incidents to prove it, and a checklist to fix it.",
+      "chunks": [
+        "With the incidents to prove it, and a checklist to fix it."
+      ]
+    }
+  ],
+  "confirm": [
+    {
+      "file": "vo/confirm-0.wav",
+      "duration": 2.112,
+      "caption": "And when it takes action, it asks first.",
+      "chunks": [
+        "And when it takes action, it asks first."
+      ]
+    },
+    {
+      "file": "vo/confirm-1.wav",
+      "duration": 2.091,
+      "caption": "You see exactly what it's going to write.",
+      "chunks": [
+        "You see exactly what it's going to write."
+      ]
+    },
+    {
+      "file": "vo/confirm-2.wav",
+      "duration": 1.664,
+      "caption": "Confirm, and it's on the record.",
+      "chunks": [
+        "Confirm, and it's on the record."
+      ]
+    }
+  ],
+  "mcp": [
+    {
+      "file": "vo/mcp-0.wav",
+      "duration": 1.515,
+      "caption": "Live in your editor instead?",
+      "chunks": [
+        "Live in your editor instead?"
+      ]
+    },
+    {
+      "file": "vo/mcp-1.wav",
+      "duration": 5.675,
+      "caption": "The same tools are available over MCP, for Claude Code, Cursor, or VS Code.",
+      "chunks": [
+        "The same tools are available over MCP, for Claude Code,",
+        "Cursor, or VS Code."
+      ]
+    },
+    {
+      "file": "vo/mcp-2.wav",
+      "duration": 3.883,
+      "caption": "Plus an open-source skill file that teaches your agent the workflow.",
+      "chunks": [
+        "Plus an open-source skill file that teaches your agent the workflow."
+      ]
+    }
+  ],
+  "outro": [
+    {
+      "file": "vo/outro-0.wav",
+      "duration": 3.008,
+      "caption": "No API keys. No external services.",
+      "chunks": [
+        "No API keys. No external services."
+      ]
+    },
+    {
+      "file": "vo/outro-1.wav",
+      "duration": 2.923,
+      "caption": "Just your team's own history, at the moment it matters.",
+      "chunks": [
+        "Just your team's own history, at the moment it matters."
+      ]
+    },
+    {
+      "file": "vo/outro-2.wav",
+      "duration": 1.045,
+      "caption": "RunbookShield.",
+      "chunks": [
+        "RunbookShield."
+      ]
+    }
+  ]
+}

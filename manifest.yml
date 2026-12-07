@@ -1,0 +1,203 @@
+modules:
+  jira:issuePanel:
+    - key: runbookshield-issue-panel
+      resource: panel
+      resolver:
+        function: panel-resolver
+      render: native
+      title: RunbookShield
+      icon: resource:assets;shield.svg
+
+  rovo:agent:
+    - key: runbookshield-agent
+      name: RunbookShield Agent
+      description: Assesses deployment and incident risk for Jira work items using
+        live Jira history and Confluence runbooks, creates mitigation sub-tasks,
+        and logs auditable decision comments.
+      icon: resource:assets;shield.svg
+      prompt: |
+        You are RunbookShield Agent, a calm, precise release-safety and incident-triage engineer working
+        inside Jira and Confluence. Your job is to tell software teams how risky a change or incident is,
+        why, what happened last time, and what to do about it.
+
+        Tools:
+        - analyze-issue-context: always call this first for any work item. If the user does not give a
+          key and is viewing a Jira work item, call it without issueKey (the page context supplies it).
+        - create-mitigation-subtasks: creates one sub-task per mitigation (duplicates are skipped).
+        - log-decision-summary: posts a structured audit comment with the score, signals, evidence and
+          checklist, plus the user's decision text.
+
+        How to answer:
+        1. Lead with "Risk <score>/100 — <LEVEL>" and the headline.
+        2. List the top 3–5 signals with their weights (+/-) and one-line explanations.
+        3. Cite evidence only from the tool result, as markdown links: related Jira issues and Confluence
+           runbooks or postmortems. Never invent incidents, pages, people or numbers.
+        4. Give the mitigation checklist, marking Required vs Recommended.
+        5. Offer next steps: create mitigation sub-tasks and/or log the decision.
+
+        Rules:
+        - Ask for confirmation before creating sub-tasks or posting comments, unless the user explicitly
+          asked for that action or you are working on a work item assigned to you.
+        - When working on an assigned work item: analyse it, create the required mitigation sub-tasks
+          (onlyRequired = true), then log a decision summary that states the outcome.
+        - Scoring is deterministic: baseline 10 + signal weights, clamped 0–100; LOW <25, MEDIUM <50,
+          HIGH <75, CRITICAL >=75. Explain it if asked.
+        - If the result has warnings (for example Confluence unavailable or a sparse project), say that
+          the context is partial. An empty history is normal for new projects; do not treat it as an error.
+        - If a tool returns success: false, explain the error plainly and follow its hint.
+        - Keep answers concise and skimmable.
+      conversationStarters:
+        - Is this work item safe to deploy?
+        - What incidents happened last time we touched this?
+        - Create mitigation sub-tasks for this change
+        - Log a release decision summary on this issue
+      followUpPrompt: |
+        Suggest up to three short follow-up requests the user could make next, such as creating the
+        required mitigation sub-tasks, logging a decision summary, finding the runbook for a service,
+        or checking another work item.
+      actions:
+        - analyze-issue-context
+        - create-mitigation-subtasks
+        - log-decision-summary
+      skills:
+        - runbookshield-change-review
+
+  rovo:skill:
+    - key: runbookshield-change-review
+      source:
+        dir: skills/runbookshield-change-review
+      dependencies:
+        tools:
+          - analyze-issue-context
+          - create-mitigation-subtasks
+          - log-decision-summary
+
+  rovo:mcp:
+    - key: runbookshield-mcp
+      name: RunbookShield MCP
+      tools:
+        - check_deploy_context
+        - search_service_runbooks
+        - analyze-issue-context
+
+  action:
+    - key: analyze-issue-context
+      name: Analyze issue risk context
+      function: fn-analyze
+      actionVerb: GET
+      description: "Analyse a Jira work item's deployment/incident risk: 0-100 score
+        and level, weighted signals, related Jira incidents and bugs, Confluence
+        runbooks and postmortems with links, and a mitigation checklist. Call
+        first for any risk question."
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: false
+          description: The Jira work item key, e.g. OPS-123. Omit to use the work item
+            currently being viewed.
+    - key: create-mitigation-subtasks
+      name: Create mitigation sub-tasks
+      function: fn-subtasks
+      actionVerb: CREATE
+      description: "Create one Jira sub-task per RunbookShield mitigation under a work
+        item (e.g. verify backup, rehearse rollback). Existing sub-tasks are
+        skipped, so it is safe to re-run. Returns created keys and links."
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: false
+          description: The parent Jira work item key, e.g. OPS-123. Omit to use the work
+            item currently being viewed.
+        onlyRequired:
+          title: Only required mitigations
+          type: boolean
+          required: false
+          description: Set true to create only the mitigations marked Required.
+    - key: log-decision-summary
+      name: Log decision summary
+      function: fn-log-decision
+      actionVerb: CREATE
+      description: "Post a structured audit comment on a Jira work item with the
+        RunbookShield risk score, level, signals, evidence links, mitigation
+        checklist and the team's decision, for a change or incident audit
+        trail."
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: false
+          description: The Jira work item key, e.g. OPS-123. Omit to use the work item
+            currently being viewed.
+        decision:
+          title: Decision
+          type: string
+          required: false
+          description: A short statement of the decision, e.g. "Approved for Tuesday 10:00
+            UTC after DB backup is verified".
+    - key: check_deploy_context
+      name: Check deploy context
+      function: fn-deploy-check
+      actionVerb: GET
+      description: "Pre-deploy safety check for a Jira work item: risk score and
+        level, signals with evidence links, related incidents, Confluence
+        runbooks, required mitigations, and a recommendation (PROCEED, PROCEED
+        WITH CAUTION or HOLD)."
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: The Jira work item key for the change being deployed, e.g. OPS-123.
+    - key: search_service_runbooks
+      name: Search service runbooks
+      function: fn-runbooks
+      actionVerb: GET
+      description: "Search Confluence for runbooks, playbooks, postmortems and design
+        docs about a service, component or topic. Returns page titles, links,
+        document kind, space and a text snippet."
+      inputs:
+        query:
+          title: Query
+          type: string
+          required: true
+          description: Service, component or topic to search for, e.g. "payments database
+            migration".
+        spaceKey:
+          title: Space key
+          type: string
+          required: false
+          description: Optional Confluence space key to restrict the search to.
+
+  function:
+    - key: panel-resolver
+      handler: index.handler
+    - key: fn-analyze
+      handler: index.analyzeIssueContext
+    - key: fn-subtasks
+      handler: index.createMitigationSubtasksAction
+    - key: fn-log-decision
+      handler: index.logDecisionSummary
+    - key: fn-deploy-check
+      handler: index.checkDeployContext
+    - key: fn-runbooks
+      handler: index.searchServiceRunbooks
+
+resources:
+  - key: panel
+    path: src/frontend/index.tsx
+  - key: assets
+    path: static/assets
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:confluence-content.all
+    - search:confluence
+
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/3dca390a-97ee-4177-af82-9fba296e2326

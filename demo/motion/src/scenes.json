@@ -1,0 +1,256 @@
+{
+  "fps": 30,
+  "gap": 0.3,
+  "scenes": [
+    {
+      "id": "cold",
+      "kind": "motion",
+      "min": 15,
+      "tail": 1.2,
+      "at": [
+        0.9,
+        2.7,
+        5.9,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "logo",
+      "kind": "motion",
+      "min": 4.6,
+      "tail": 1.7,
+      "at": [
+        1.5
+      ]
+    },
+    {
+      "id": "panel",
+      "kind": "clip",
+      "tail": 0.6,
+      "at": [
+        0.6,
+        5.6
+      ],
+      "cuts": [
+        {
+          "src": "01-panel",
+          "from": 0,
+          "to": 4.5,
+          "rate": 1
+        },
+        {
+          "src": "01-panel",
+          "from": 44,
+          "to": 56,
+          "rate": 1.2
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "kind": "motion",
+      "min": 17,
+      "tail": 1.4,
+      "at": [
+        0.9,
+        null,
+        5.2,
+        11.0,
+        14.6
+      ]
+    },
+    {
+      "id": "evidence",
+      "kind": "clip",
+      "tail": 0.5,
+      "at": [
+        0.5,
+        8.0,
+        14.2
+      ],
+      "cuts": [
+        {
+          "src": "01-panel",
+          "from": 56,
+          "to": 93,
+          "rate": 2
+        }
+      ]
+    },
+    {
+      "id": "subtasks",
+      "kind": "clip",
+      "tail": 0.8,
+      "at": [
+        0.3,
+        7.0,
+        10.6
+      ],
+      "cuts": [
+        {
+          "src": "02-actions",
+          "from": 0,
+          "to": 2.5,
+          "rate": 1
+        },
+        {
+          "src": "02-actions",
+          "from": 2.5,
+          "to": 15,
+          "rate": 3
+        },
+        {
+          "src": "02-actions",
+          "from": 15,
+          "to": 20,
+          "rate": 1.25
+        },
+        {
+          "src": "02-actions",
+          "from": 29,
+          "to": 35,
+          "rate": 1.25
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "kind": "clip",
+      "tail": 0.6,
+      "at": [
+        0.4,
+        8.9,
+        14.6
+      ],
+      "cuts": [
+        {
+          "src": "03-comment",
+          "from": 0,
+          "to": 8,
+          "rate": 3
+        },
+        {
+          "src": "03-comment",
+          "from": 8,
+          "to": 17,
+          "rate": 1.5
+        },
+        {
+          "src": "03-comment",
+          "from": 31.3,
+          "to": 57,
+          "rate": 2.2
+        }
+      ]
+    },
+    {
+      "id": "rovo",
+      "kind": "clip",
+      "tail": 0.6,
+      "at": [
+        0.2,
+        null,
+        4.2,
+        10.8,
+        null
+      ],
+      "cuts": [
+        {
+          "src": "04-rovo",
+          "from": 0,
+          "to": 5,
+          "rate": 1.25
+        },
+        {
+          "src": "04-rovo",
+          "from": 5,
+          "to": 15,
+          "rate": 1.4
+        },
+        {
+          "src": "04-rovo",
+          "from": 15,
+          "to": 24,
+          "rate": 1.2
+        },
+        {
+          "src": "04-rovo",
+          "from": 24,
+          "to": 40,
+          "rate": 3.2
+        }
+      ]
+    },
+    {
+      "id": "confirm",
+      "kind": "clip",
+      "tail": 0.6,
+      "at": [
+        0.4,
+        6.4,
+        13.6
+      ],
+      "cuts": [
+        {
+          "src": "04-rovo",
+          "from": 88,
+          "to": 92,
+          "rate": 1
+        },
+        {
+          "src": "04-rovo",
+          "from": 92,
+          "to": 97,
+          "rate": 2.5
+        },
+        {
+          "src": "04-rovo",
+          "from": 97,
+          "to": 102,
+          "rate": 1
+        },
+        {
+          "src": "04-rovo",
+          "from": 117.5,
+          "to": 122,
+          "rate": 1
+        },
+        {
+          "src": "04-rovo",
+          "from": 122,
+          "to": 129,
+          "rate": 3.5
+        },
+        {
+          "src": "04-rovo",
+          "from": 129,
+          "to": 132,
+          "rate": 1.2
+        }
+      ]
+    },
+    {
+      "id": "mcp",
+      "kind": "motion",
+      "min": 13.5,
+      "tail": 1.8,
+      "at": [
+        0.7,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "outro",
+      "kind": "motion",
+      "min": 10,
+      "tail": 3.2,
+      "at": [
+        0.45,
+        null,
+        null
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "runbookshield",
+  "version": "1.0.0",
+  "description": "RunbookShield: deployment-risk and incident-context agent for Jira & Confluence, with Rovo agent and MCP tools.",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "forge lint",
+    "verify": "tsc --noEmit && forge lint",
+    "deploy": "forge deploy --non-interactive -e development",
+    "install:demo": "forge install --upgrade"
+  },
+  "dependencies": {
+    "@forge/api": "latest",
+    "@forge/bridge": "latest",
+    "@forge/react": "latest",
+    "@forge/resolver": "latest",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.4"
+  }
+}
