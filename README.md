@@ -11,9 +11,24 @@ an MCP server — built on Atlassian Forge. Codegeist 2026 entry (Apps for Softw
 
 No paid API keys and no external egress: everything uses the host site's Jira and Confluence REST APIs.
 
+**Demo video:** [youtu.be/x_g_5bmSeoM](https://youtu.be/x_g_5bmSeoM) ·
 **Install:** [yasinahmed.xyz/runbookshield/install](https://yasinahmed.xyz/runbookshield/install) (short link to Atlassian's
 signed install page) · **Website:** [yasinahmed.xyz/runbookshield](https://yasinahmed.xyz/runbookshield) ·
 **Privacy:** [PRIVACY.md](./PRIVACY.md) ([web version](https://yasinahmed.xyz/runbookshield/privacy))
+
+## Demo
+
+[![Watch the RunbookShield demo on YouTube (3:01)](https://img.youtube.com/vi/x_g_5bmSeoM/maxresdefault.jpg)](https://youtu.be/x_g_5bmSeoM)
+
+**[▶ Watch the 3-minute demo on YouTube](https://youtu.be/x_g_5bmSeoM)**. Chapters:
+[issue panel](https://youtu.be/x_g_5bmSeoM?t=24) ·
+[score explained](https://youtu.be/x_g_5bmSeoM?t=38) ·
+[evidence](https://youtu.be/x_g_5bmSeoM?t=57) ·
+[mitigation sub-tasks](https://youtu.be/x_g_5bmSeoM?t=76) ·
+[audit comment](https://youtu.be/x_g_5bmSeoM?t=91) ·
+[Rovo agent](https://youtu.be/x_g_5bmSeoM?t=112) ·
+[human confirmation](https://youtu.be/x_g_5bmSeoM?t=135) ·
+[MCP](https://youtu.be/x_g_5bmSeoM?t=155)
 
 ## Layout
 

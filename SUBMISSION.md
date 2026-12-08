@@ -83,6 +83,8 @@ Empty project? The panel reports LOW/MEDIUM risk with "No related Jira issues fo
 
 ## Demo video (3:01)
 
+**YouTube:** https://youtu.be/x_g_5bmSeoM
+
 `demo/RunbookShield-demo.mp4`, with captions in `demo/RunbookShield-demo.srt`. Chapters:
 0:00 cold open · 0:24 issue panel · 0:38 score explained · 0:57 evidence · 1:16 mitigation sub-tasks ·
 1:31 audit comment · 1:52 Rovo agent · 2:15 human confirmation · 2:35 MCP · 2:50 outro.
